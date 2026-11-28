@@ -35,4 +35,4 @@ An end-to-end Business Intelligence (BI) and predictive analytics solution built
 ---
 
 ## 📸 Dashboard Preview
-![AI-Powered Sales Dashboard](power bi.png)
+![AI-Powered Sales Dashboard](power20%bi.png)
